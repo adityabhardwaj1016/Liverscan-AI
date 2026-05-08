@@ -1,0 +1,100 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* IMAGE */
+img {
+    margin-top: 15px;
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+/* RESULT */
+.result-box {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.prediction {
+    font-size: 22px;
+    font-weight: 600;
+    color: #22c55e;
+}
+
+/* CONFIDENCE BAR */
+.confidence-bar {
+    width: 100%;
+    background: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.confidence-fill {
+    height: 22px;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    line-height: 22px;
+    transition: width 0.6s ease;
+}
+
+.low { background: #ef4444; }
+.medium { background: #f59e0b; }
+.high { background: #22c55e; }
+
+.warning {
+    color: #f87171;
+    margin-top: 10px;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
